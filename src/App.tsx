@@ -3,7 +3,7 @@ import Layout from './components/Layout/Layout';
 import Home from './pages/Home/Home';
 import ProductList from './pages/ProductList/ProductList';
 import ProductDetail from './pages/ProductDetail/ProductDetail';
-import Cart from './pages/Cart/Cart';
+import Cart from './pages/Cart/Cart'
 
 function App() {
     return (
