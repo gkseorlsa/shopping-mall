@@ -4,7 +4,7 @@ import styles from './Button.module.css'
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
     variant?: 'primary' | 'secondary' | 'danger'
     fullWidth?: boolean
-    childred: ReactNode
+    children: ReactNode
 }
 
 function Button({

@@ -99,7 +99,9 @@ function ProductDetail() {
 
                 {/* 정보 */}
                 <div className={styles.infoSection}>
-                    <p className={styles.category}></p>
+                    <p className={styles.category}>
+                        {product.category}
+                    </p>
 
                     <h1 className={styles.name}>
                         {product.name}

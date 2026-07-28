@@ -18,10 +18,11 @@ export interface Product{
     price:number;
     category:Category;
     image: string;
+    description:string;
     stock:number;
     rating:number;
     reviewCount:number;
-    option?:ProductOption[]
+    options?:ProductOption[]
     isBest?:boolean;
     isNew?:boolean;
 }
