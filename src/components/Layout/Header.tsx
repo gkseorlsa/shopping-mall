@@ -21,7 +21,7 @@ function Header() {
                     <Link to='/' className={styles.navLink}>
                         홈
                     </Link>
-                    <Link to='/product' className={styles.navLink}>
+                    <Link to='/products' className={styles.navLink}>
                         상품 목록
                     </Link>
                 </nav>
