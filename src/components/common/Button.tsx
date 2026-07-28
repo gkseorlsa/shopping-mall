@@ -9,7 +9,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 function Button({
     variant = 'primary',
-    fullWidth = false
+    fullWidth = false,
     children,
     className='',
     ...rest
